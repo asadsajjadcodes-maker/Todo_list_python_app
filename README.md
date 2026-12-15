@@ -22,7 +22,10 @@
 - **Add Tasks:** Append new tasks directly to persistent disk storage (`tasks.txt`).
 - **View Numbered Task List:** Read and display all active tasks with 1-based indexing (`enumerate`).
 - **Delete Tasks by Index:** Validate user-selected task numbers and update the stored task list in place.
-- **Interactive Menu Loop:** Continuous CLI loop with input validation for menu options (`1–4`).
+- **Interactive Menu Loop:** Continuous CLI loop that rejects out-of-range menu choices (`1–4`).
+- **Lowercase Storage:** Tasks are saved in lowercase.
+
+> **Note:** `tasks.txt` is created by the first **Add a task**. Choosing **View** or **Delete** before any task exists, or typing a non-numeric choice, currently raises an error.
 
 ---
 
